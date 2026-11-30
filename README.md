@@ -1,0 +1,1 @@
+Publique index.html no GitHub Pages. Banco de 138 questões. Questões originais identificadas; gabarito inferido, sem chave oficial. Revisão parcial das questões inéditas.
